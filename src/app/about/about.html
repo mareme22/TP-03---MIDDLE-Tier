@@ -1,0 +1,31 @@
+<div class="container">
+  <div class="panel panel-primary">
+    <!-- En-tête du panel -->
+    <div class="panel-heading">
+      <h3>About</h3>
+    </div>
+
+    <!-- Corps du panel -->
+    <div class="panel-body">
+      <!-- Section Infos -->
+      <h4>Infos:</h4>
+      <ul class="list-group">
+        <li class="list-group-item"><strong>Nom:</strong> {{ info.nom }}</li>
+        <li class="list-group-item"><strong>Email:</strong> {{ info.email }}</li>
+        <li class="list-group-item"><strong>Tel:</strong> {{ info.tel }}</li>
+      </ul>
+
+      <!-- Section Commentaires -->
+      <h4>Commentaires:</h4>
+      <ul class="list-group">
+        <li
+          class="list-group-item d-flex justify-content-between"
+          *ngFor="let commentaire of commentaires"
+        >
+          <span>{{ commentaire.texte }}</span>
+          <span class="badge">{{ commentaire.date }}</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
